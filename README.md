@@ -143,6 +143,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [igly.ai](https://igly.ai/) - AI-powered image editing for background removal, generative fill, upscaling, and product photo editing.
 - [Zeplin](https://zeplin.io/) - Handoff designs and styleguides with accurate specs, assets, code snippets—automatically.
 - [Whimsical](https://whimsical.com/) - Unified suite of collaboration tools. Great for product specs, wikis, brainstorming, ideation, user flows, architecture diagrams and more.
+- [Kite](https://kite.new) - Agent-first design tool where your team and AI agents (Claude, ChatGPT, Cursor, Codex via hosted MCP) edit the same canvas live.
 - [Lanhu](https://lanhuapp.com/web/#/item) - Efficient product design collaboration platform.
 - [图怪兽](https://818ps.com) - 作图神器.
 - [uizard](https://uizard.io/) - Transform your hand-drawn wireframes into digital design files and front-end code – automatically!
