@@ -53,6 +53,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 
 - [Baremetrics](https://baremetrics.com/) - Metrics, dunning, and engagement tools for SaaS & subscription businesses.
 - [Beton Inspector](https://github.com/getbeton/inspector) - Open-source revenue intelligence; scores accounts from PostHog product-usage data + CRM and routes the warmest leads to sales. Self-hostable (OSS alternative to Pocus / Common Room).
+- [CashFlow13Week](https://cashflow13.hanzilla.co/) - Browser-local 13-week direct cash flow forecasting and ABL borrowing base (BBC) workbench with zero server uploads and an MIT open-source CLI ([source](https://github.com/hanzili/cashflow-13week-abl-bbc-cli)).
 - [GrowingIO](https://www.growingio.com/) - 一站式数字化增长整体方案服务商。为产品、运营、市场、数据团队及管理者提供客户数据平台（CDP）、广告分析、产品分析、智能运营等产品和咨询服务。
 - [BDP](https://me.bdp.cn/home.html) - Data analysis platform.
 - [ChartCube](https://chartcube.alipay.com/) - Online chart generator.
