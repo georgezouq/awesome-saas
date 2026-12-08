@@ -166,6 +166,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [loggly](https://www.loggly.com/) - Log analysis & monitoring in the cloud.
 - [API Status Check](https://apistatuscheck.com) - Free real-time status monitoring dashboard for 114+ developer APIs including AWS, Stripe, GitHub, and OpenAI.
 - [Muscula](https://muscula.com/) - Lightweight, affordable, AI-powered error monitoring and debugging platform for applications and websites.
+- [12happy](https://www.12hpy.com) - Uptime monitoring with status pages; every alert is confirmed from a second location before it is sent.
 
 ## CRM & HR
 
