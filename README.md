@@ -4,6 +4,8 @@ A curated list of awesome SaaS (Software as a server) starter.
 
 ## Contents
 
+- [LaunchFilter](https://launchfilter.com) - Audited database of 766 startup directories with 6-month organic traffic trends and badge-trap checks.
+
 - [Book](#book)
 - [Low & No Code](#low--no-code)
 - [Information](#information)
