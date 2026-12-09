@@ -58,6 +58,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [ChartCube](https://chartcube.alipay.com/) - Online chart generator.
 - [小葫芦](https://www.xiaohulu.com/gonghui/) - 达人数据统计分析工具
 - [Crawlbase](https://crawlbase.com/) - Your go-to tool for effortless website data extraction! Easily collect information with our user-friendly interface and enjoy seamless crawling for all your data needs.
+- [Copycull for Google Sheets](https://addons.greatwork.company/sheets-dedupe?ref=georgezouq-awesome-saas) - Find, highlight, merge or remove duplicate rows in Google Sheets and duplicate responses in Forms, with a preview and a backup first.
 
 ## Project & Team Management
 
