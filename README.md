@@ -41,6 +41,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [IVS](https://www.ivx.cn/)
 - [teleportHQ](https://teleporthq.io/) - teleportHQ is the collaborative low code platform that automatically writes code and deploys so you don’t have to.
 - [AppSmith](https://github.com/appsmithorg/appsmith) - Build custom CRUD apps that talk to any API or database. All without HTML or CSS.
+- [Zapier vs Make vs n8n: A Practical Comparison](https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html) - Side-by-side comparison of pricing, data handling, and self-hosting tradeoffs across the three most common workflow automation platforms.
 
 ## Information
 
