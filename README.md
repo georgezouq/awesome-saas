@@ -70,6 +70,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [PingCode](https://pingcode.com/) - 新一代研发管理平台，让研发管理自动化、数据化、智能化，帮助企业提升研发效能.
 
 ## Marketing
+- [FairValid](https://fairvalid.com) - Verify supplied email addresses or bulk lists and find business contacts through dashboard, REST API or hosted MCP; limited free credits.
 
 - [DayOneLead](https://dayonelead.com) - Tracks newly registered LLCs and corporations across 5 US states from public filings and enriches each with verified owner name, phone, email, and website for first-mover B2B prospecting. Free trial.
 - [AnswerLens](https://app.sfdj.net/) - Audits B2B SaaS pricing pages for plan-fit, proof, and decision-making gaps.
