@@ -91,7 +91,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [Screpy](https://screpy.com/) - AI-assisted SEO platform for technical audits, rank tracking, page-speed monitoring, and reporting.
 - [GetAppNiche](https://getappniche.com/) - iOS App Store market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
-
+- [PassiveBacklinks](https://passivebacklinks.com) - AI backlink outreach agent for SaaS founders, solo creators and lean agencies: finds pages ranking for your keywords, drafts a personal pitch for each page, follows up, and verifies each link on the live page. 7-day free trial, from $99/month.
 
 ## Low & No Code Platform
 
