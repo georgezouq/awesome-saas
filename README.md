@@ -128,6 +128,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [wombo.art](https://app.wombo.art/) - Create amazing works of art in seconds with the power of AI.
 - [Vedika](https://vedika.io/) - AI-powered Vedic astrology API with 6-agent swarm intelligence for natural language predictions.
 - [Hellomatik](https://hellomatik.com) - AI agent platform that turns company knowledge into agents that answer, sell and book across WhatsApp, email and web.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free zero-auth clinical and nutrition Remote MCP server (37 API-callable WHO/Asia-Pacific calculators, 41 total free browser-private web tools, 5 SKILL.md skills, 15-language GitHub directory; non-diagnostic).
 
 ## VR
 
