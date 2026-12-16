@@ -68,6 +68,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [XDeveloper](https://x-developer.cn/) - 帮助企业基于研发度量构建起高效交付体系。
 - [Taskade](https://www.taskade.com/spaces/rshcAWanYLxmWNq4) - Map out your workflow, from ideas to action.
 - [PingCode](https://pingcode.com/) - 新一代研发管理平台，让研发管理自动化、数据化、智能化，帮助企业提升研发效能.
+- [Repstub for HighLevel](https://hl.greatwork.company/commissions?ref=georgezouq-awesome-saas) - Repstub turns won deals and paid invoices into commission statements your manager approves. 14-day trial, then $79/mo.
 
 ## Marketing
 
