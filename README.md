@@ -41,6 +41,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [IVS](https://www.ivx.cn/)
 - [teleportHQ](https://teleporthq.io/) - teleportHQ is the collaborative low code platform that automatically writes code and deploys so you don’t have to.
 - [AppSmith](https://github.com/appsmithorg/appsmith) - Build custom CRUD apps that talk to any API or database. All without HTML or CSS.
+- [Sajel](https://sajel.om/) - No-code work platform for boards, records, views, forms, apps and automations, with English and Arabic interfaces.
 
 ## Information
 
