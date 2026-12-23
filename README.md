@@ -128,6 +128,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [wombo.art](https://app.wombo.art/) - Create amazing works of art in seconds with the power of AI.
 - [Vedika](https://vedika.io/) - AI-powered Vedic astrology API with 6-agent swarm intelligence for natural language predictions.
 - [Hellomatik](https://hellomatik.com) - AI agent platform that turns company knowledge into agents that answer, sell and book across WhatsApp, email and web.
+- [WAR ROOM](https://getwarroom.vercel.app/) - AI departments for a one-person company: an AI VP assigns work to nine departments and the CEO approves high-risk actions. Available now, paid plans from $199/mo.
 
 ## VR
 
