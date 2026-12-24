@@ -177,6 +177,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 
 - [NextCloud](https://nextcloud.com) - A safe home for all your data, community-driven free & open source.
 - [DeployBase](https://deploybase.io) - Managed cloud hosting for WordPress, Laravel and Node.js with free SSL and automatic backups.
+- [Apidly Cloud](https://apidly.com) - Managed GPU servers for AI, billed by the second, with ready templates (ComfyUI, vLLM, Jupyter) and an API.
 
 ## RPA
 
