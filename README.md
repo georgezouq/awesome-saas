@@ -127,7 +127,8 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [Lobe](https://lobe.ai/) - Helps you train machine learning models with a free, easy to use tool.
 - [wombo.art](https://app.wombo.art/) - Create amazing works of art in seconds with the power of AI.
 - [Vedika](https://vedika.io/) - AI-powered Vedic astrology API with 6-agent swarm intelligence for natural language predictions.
-- [Hellomatik](https://hellomatik.com) - AI agent platform that turns company knowledge into agents that answer, sell and book across WhatsApp, email and web. - [NeuLume OCR](https://ocr.neulume.ai/en/developers/) - OCR API and MCP server that extracts on-screen text from videos (MP4/MOV/M4V) and images (PNG/JPG/WebP) into timestamped TXT/SRT/VTT. 300-credit free trial, credit packs from $4.99.
+- [Hellomatik](https://hellomatik.com) - AI agent platform that turns company knowledge into agents that answer, sell and book across WhatsApp, email and web.
+- - [NeuLume OCR](https://ocr.neulume.ai/en/developers/) - OCR API and MCP server that extracts on-screen text from videos (MP4/MOV/M4V) and images (PNG/JPG/WebP) into timestamped TXT/SRT/VTT. 300-credit free trial, credit packs from $4.99.
 
 ## VR
 
