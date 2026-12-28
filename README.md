@@ -68,6 +68,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [XDeveloper](https://x-developer.cn/) - 帮助企业基于研发度量构建起高效交付体系。
 - [Taskade](https://www.taskade.com/spaces/rshcAWanYLxmWNq4) - Map out your workflow, from ideas to action.
 - [PingCode](https://pingcode.com/) - 新一代研发管理平台，让研发管理自动化、数据化、智能化，帮助企业提升研发效能.
+- [Rowbell for Google Sheets](https://addons.greatwork.company/sheets-change-alerts?ref=georgezouq-awesome-saas) - Rowbell alerts you when a cell, row or condition in Google Sheets changes, showing the old value, the new value and who changed it.
 
 ## Marketing
 
