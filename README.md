@@ -149,6 +149,7 @@ A curated list of awesome SaaS (Software as a server) starter.
 - [proto](https://proto.io/) - Create fully-interactive high-fidelity prototypes that look and work exactly like your app should.
 - [包小盒](https://baoxiaohe.com) - 在线3D包装设计工具_包装设计_印刷定制_渲染效果
 - [MasterGo](https://mastergo.com/) - 面向团队的专业 UI/UX 设计工具，多人同时编辑、随时在线评审、设计一键交付，让想法更快实现.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Discussion
 
